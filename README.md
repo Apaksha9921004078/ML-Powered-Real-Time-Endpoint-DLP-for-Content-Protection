@@ -1,0 +1,2 @@
+# ML-Powered-Real-Time-Endpoint-DLP-for-Content-Protection
+The most existing DLP systems fail to fully protect sensitive information. They focus on monitoring network traffic/securing cloud platforms &amp; fail to cover most critical point of risk at endpoint. Simple actions such as taking screenshots &amp; copying text to clipboard can directly lead to sensitive data leaks. This gap project aims to solve.
